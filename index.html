@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLCKCANVA TATTOO STUDIO</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-p3Y0bU+gaVQw4XlDOy5XZpD9YpQXz8k8ATkY0V6JRh5XCriXgW7JzGRuB0iupfdCjV2EBnZG8sqJ0L0Y6Y4F4g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">BLCKCANVA <span>TATTOO STUDIO</span></h2>
+
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">Artist</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#booking">Book</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+</header>
+
+<div class="mobile-menu">
+    <a href="#home">Home</a>
+    <a href="#about">Artist</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#booking">Book</a>
+    <a href="#contact">Contact</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-media" aria-hidden="true">
+        <img class="hero-background active" src="HEROBG.jpg" alt="">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <h1><font color="white">INK THAT TELLS<br/> <span>YOUR STORY</span></font></h1>
+        <p>
+            <font color="white">Premium custom tattoos crafted with precision, passion, and artistic mastery.</font>
+        </p>
+        <a href="#booking" class="btn">
+            Book Your Session
+        </a>
+    </div>
+    <div class="scroll-cue" aria-hidden="true"></div>
+</section>
+
+<!-- ABOUT -->
+<section class="about reveal" id="about">
+    <div class="about-image">
+        <img src="SAM.jpg" alt="Tattoo Artist">
+    </div>
+    <div class="about-text">
+        <h2>Meet Your Artist: <font color="black">Sam</font></h2>
+        <p>
+            With years of hands-on experience and a genuine passion for the craft, our artist brings both skill and heart to every piece of ink. Known for a steady hand, sharp attention to detail, and a friendly, easygoing approach, he takes the time to really listen to what you want, whether it's a bold custom design or a small meaningful piece, and works with you to bring it to life. Clients keep coming back not just for the quality of the work, but for the comfortable, welcoming vibe he creates in the studio. Whether it's your first tattoo or your fifteenth, you'll feel at ease from the moment you sit down in the chair.
+        </p>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+    <h2 class="reveal">RECENT WORK</h2>
+    <div class="gallery-grid" data-stagger-group>
+        <div class="gallery-item reveal reveal-stagger"><img src="tat 1.jpg" alt="Tattoo 1"></div>
+        <div class="gallery-item reveal reveal-stagger"><img src="tat 2.jpg" alt="Tattoo 2"></div>
+        <div class="gallery-item reveal reveal-stagger"><img src="tat 3.jpg" alt="Tattoo 3"></div>
+        <div class="gallery-item reveal reveal-stagger"><img src="tat 4.jpg" alt="Tattoo 4"></div>
+        <div class="gallery-item reveal reveal-stagger"><img src="tat 5.jpg" alt="Tattoo 5"></div>
+
+        <div class="gallery-item reveal reveal-stagger"><img src="tat 6.jpg" alt="Tattoo 6"></div>
+        <div class="gallery-item reveal reveal-stagger"><img src="tat 7.jpg" alt="Tattoo 7"></div>
+        <div class="gallery-item reveal reveal-stagger"><img src="tat 8.jpg" alt="Tattoo 8"></div>
+        <div class="gallery-item reveal reveal-stagger"><img src="tat 9.jpg" alt="Tattoo 9"></div>
+        <div class="gallery-item reveal reveal-stagger"><img src="tat 10.jpg" alt="Tattoo 10"></div>
+        <div class="gallery-item reveal reveal-stagger"><img src="tat 11.jpg" alt="Tattoo 11"></div>
+        <div class="gallery-item reveal reveal-stagger"><img src="tat 12.jpg" alt="Tattoo 12"></div>
+    </div>
+</section>
+
+<!-- BOOK -->
+<section class="booking" id="booking">
+    <div class="booking-container reveal">
+        <h2>BOOK AN APPOINTMENT</h2>
+        <form>
+            <input type="text" name="from_name" placeholder="Your Full Name" required>
+            <input type="email" name="from_email" placeholder="Email Address" required>
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+            <input type="date" name="date" required>
+            <textarea name="message" placeholder="Describe your tattoo idea (placement, size, style)..." required></textarea>
+            <button type="submit" class="btn btn-submit">Request Appointment</button>
+        </form>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact reveal" id="contact">
+    <h2>VISIT US</h2>
+    <p><i class="fas fa-map-marker-alt"></i>Fichardt St, Sasolburg, 1947. South Africa</p>
+    <div class="socials">
+        <a href="https://www.facebook.com/share/19ZDTe6ZvV/" aria-label="Facebook">
+            <svg viewBox="0 0 320 512" aria-hidden="true" focusable="false">
+                <path d="M279.14 288l14.22-92.66h-88.91V127.42c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.14 44.38-121.14 124.72v70.62H22.89V288h81.33v224h100.17V288z" />
+            </svg>
+        </a>
+        <a href="https://www.instagram.com/samink_za?igsh=MTBqOTJrdWtoM251NA==" aria-label="Instagram">
+            <svg viewBox="0 0 448 512" aria-hidden="true" focusable="false">
+                <path d="M224 202.7c-39.9 0-72.3 32.4-72.3 72.3s32.4 72.3 72.3 72.3 72.3-32.4 72.3-72.3-32.4-72.3-72.3-72.3zm146.4-41.8c0 14.9-12.1 27-27 27h-24c-14.9 0-27-12.1-27-27v-24c0-14.9 12.1-27 27-27h24c14.9 0 27 12.1 27 27v24zm76.1 27.2c-1.7-35.7-9.9-67.3-36.2-93.6s-57.9-34.5-93.6-36.2C276.4 48 215.6 48 159.3 48c-35.8 1.7-67.4 9.9-93.6 36.2S31.2 139.2 29.5 175C28 231.4 28 292.2 28 348.5c1.7 35.7 9.9 67.3 36.2 93.6s57.9 34.5 93.6 36.2c56.4 1.7 117.2 1.7 173.5 0 35.7-1.7 67.3-9.9 93.6-36.2s34.5-57.9 36.2-93.6c1.7-56.4 1.7-117.2 0-173.5zM398.8 388c-7.8 19.5-22.9 34.7-42.4 42.4-29.4 11.8-99.2 9.1-132.4 9.1s-103 2.6-132.4-9.1c-19.5-7.8-34.7-22.9-42.4-42.4-11.8-29.4-9.1-99.2-9.1-132.4s-2.6-103 9.1-132.4c7.8-19.5 22.9-34.7 42.4-42.4 29.4-11.8 99.2-9.1 132.4-9.1s103-2.6 132.4 9.1c19.5 7.8 34.7 22.9 42.4 42.4 11.8 29.4 9.1 99.2 9.1 132.4s2.7 103-9.1 132.4z" />
+            </svg>
+        </a>
+        <a href="https://www.tiktok.com/@sammymine" aria-label="TikTok">
+            <svg viewBox="0 0 448 512" aria-hidden="true" focusable="false">
+                <path d="M448 209.4c-15.1 7-31.3 11.7-48.3 13.7c-19.2 2.3-37.6 1.1-55.2-3.8v128.5c0 47.1-38.1 85.3-85.1 85.3c-38.6 0-72.5-22.4-88.1-55.1c-3.8-8.5-3.1-18.3 2-26.2c5-7.9 13.6-12.9 23.1-12.9c4.6 0 9.1 1.1 13.1 3.1c8.8 4.3 19.5 11 30.1 14.8V210.9c-22.8-1.7-44.7-9.2-62.8-21.6c-24.2-17.2-42.1-43.4-50.7-73.4c-8.7-30.1-8.3-62.6 1.2-92.6c1.8-5.2 4.6-10.1 8.4-14.3c3.8-4.2 8.4-7.5 13.6-9.7c21.4-9.6 45.8-9 67.5 1.6c7.7 4.2 14.3 10.1 19.2 17.2c5 7.1 7.9 15.2 8.4 23.7c0.5 8.5-1.8 17-7.1 24c-4.1 5.4-9.8 9.5-16.5 11.8c-6.7 2.3-14.1 2.5-20.9 0.5c-14.5-4.3-27.4-12.4-37.8-23.2c-5.2-5.3-9.8-11.2-13.4-17.6c-3.6-6.4-6.1-13.4-7.5-20.6c-2.9-14.5-0.8-29.4 6.1-42.5c7-13.1 18.2-23.4 31.8-29.1c13.7-5.7 28.8-7.2 43.3-4.1c15.2 3.3 29.5 11.5 40.6 23.3c22.2 24.2 33.7 56.4 31.7 88.8c-2 32.4-16.3 63.3-39.7 85.5c-10 9.4-21.8 16.6-34.8 20.6c-13 4-26.6 4.7-39.9 2c-6.8-1.4-13.4-3.7-19.6-6.8v125.2c0 74.6 60.4 135 135 135c74.6 0 135-60.4 135-135V209.4z" />
+            </svg>
+        </a>
+    </div>
+</section>
+
+<footer>
+    <p>Proudly designed and developed by Lesedi Nkhethoa</p>
+</footer>
+
+<button class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+    // Replace with your own Public Key from EmailJS > Account > General
+    emailjs.init("f7Ay6zM8VWHwzlnEr");
+</script>
+<script src="script.js"></script>
+</body>
+</html>
